@@ -1,38 +1,66 @@
 <!doctype html>
-<html lang="en" class="dark">
+<html lang="en" class="h-full antialiased">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>zdots jobs — Get hired for real client work</title>
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, maximum-scale=5, viewport-fit=cover"
+    />
+    <title>ZDOTS Jobs | Careers &amp; Verified Talent Pool at ZDOTS</title>
     <meta
       name="description"
-      content="Join the verified ZDOTS talent pool. Show your portfolio, get verified once, and receive design, video and development work from real ZDOTS clients."
+      content="Apply for open roles and join the verified ZDOTS talent pool across Graphics Design, UI/UX, Video Editing, Web Development, SEO, and AI Automation. Apply directly via Email or WhatsApp."
     />
-    <meta name="theme-color" content="#0B0B0F" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="author" content="ZDOTS" />
+    <link rel="canonical" href="https://jobs.zdots.net/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://jobs.zdots.net/" />
+    <meta property="og:site_name" content="ZDOTS Jobs" />
+    <meta property="og:title" content="ZDOTS Jobs | Careers &amp; Verified Talent Pool at ZDOTS" />
+    <meta
+      property="og:description"
+      content="Apply for real ZDOTS client projects and team roles. Submit your portfolio directly via Email or WhatsApp."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@zdotsnet" />
+    <meta name="twitter:title" content="ZDOTS Jobs | Careers &amp; Verified Talent Pool at ZDOTS" />
+    <meta
+      name="twitter:description"
+      content="Apply for real ZDOTS client projects and team roles directly via Email or WhatsApp."
+    />
+    <meta name="theme-color" media="(prefers-color-scheme: light)" content="#ffffff" />
+    <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#000000" />
+    <link rel="icon" href="./favicon.ico" sizes="any" />
+    <link rel="icon" href="./icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap"
       rel="stylesheet"
     />
-    <!-- Restore SPA route after GitHub Pages 404.html redirect -->
     <script>
-      (function (l) {
-        if (l.search[1] === '/') {
-          var decoded = l.search
-            .slice(1)
-            .split('&')
-            .map(function (s) {
-              return s.replace(/~and~/g, '&');
-            })
-            .join('?');
-          window.history.replaceState(null, null, l.pathname.slice(0, -1) + decoded + l.hash);
-        }
-      })(window.location);
+      (function () {
+        try {
+          var stored = localStorage.getItem("zdots-jobs-theme");
+          var prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+          if (stored === "dark" || (!stored && prefersDark)) {
+            document.documentElement.classList.add("dark");
+          } else {
+            document.documentElement.classList.remove("dark");
+          }
+        } catch (e) {}
+      })();
     </script>
+    <style>
+      @media (hover: hover) and (pointer: fine) {
+        html, body { cursor: url("./cursors/dark/arrow.cur"), default; }
+        a, button, [role="button"], [role="tab"], label, select, input[type="submit"], input[type="button"], .cursor-pointer { cursor: url("./cursors/dark/hand.cur"), pointer; }
+        input[type="text"], input[type="email"], input[type="tel"], input[type="url"], textarea { cursor: url("./cursors/dark/ibeam.cur"), text; }
+      }
+    </style>
   </head>
-  <body class="bg-[#0B0B0F] text-white antialiased selection:bg-[#3A5DFF]/30 selection:text-white">
+  <body class="min-h-full bg-surface text-ink">
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
