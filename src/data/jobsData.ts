@@ -3,8 +3,8 @@ export const ZDOTS_CONTACT = {
   parentBrand: "ZDOTS",
   parentUrl: "https://zdots.net",
   email: "contact@zdots.net",
-  // Replace with your exact WhatsApp number in international format (digits only, e.g. "8801XXXXXXXXX")
-  whatsappNumber: "",
+  whatsappNumber: "8801872645606",
+  whatsappDisplay: "+880 1872-645606",
   whatsappHandle: "@zdotsofficial",
   telegramUrl: "https://t.me/zdotsnet",
   discordUrl: "https://discord.gg/3kj2JdS9Mx",

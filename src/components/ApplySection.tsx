@@ -95,7 +95,7 @@ export function ApplySection({ selectedRole, selectedCategory }: ApplySectionPro
                   <div>
                     <p className="text-[14px] font-semibold text-ink">Direct WhatsApp Hiring Desk</p>
                     <p className="text-[13px] text-mute">
-                      Fastest response · {ZDOTS_CONTACT.whatsappHandle}
+                      Fastest response · {ZDOTS_CONTACT.whatsappDisplay}
                     </p>
                   </div>
                 </div>
